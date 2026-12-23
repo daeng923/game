@@ -1,0 +1,2 @@
+Taruh file suara (.wav atau .mp3) di folder ini.
+Nama file lihat di daftar-suara.txt

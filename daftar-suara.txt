@@ -1,0 +1,33 @@
+NAMA FILE (.wav atau .mp3)  |  KALIMAT
+
+--- Utama (buat ini dulu) ---
+sudah-subuh-ayo-bangun  |  Sudah subuh. Ayo bangun
+ayo-ke-kamar-mandi-berdoa-dulu-sebelum-masuk  |  Ayo ke kamar mandi. Berdoa dulu sebelum masuk
+ayo-bersih-bersih  |  Ayo bersih-bersih
+ayo-berwudhu-ketuk-sesuai-urutan  |  Ayo berwudhu. Ketuk sesuai urutan
+ayo-siapkan-pakaian-dan-sajadah-untuk-sholat  |  Ayo siapkan pakaian dan sajadah untuk sholat
+ayo-sholat-subuh-ketuk-gerakannya-sesuai-urutan  |  Ayo sholat subuh. Ketuk gerakannya sesuai urutan
+masya-allah-hebat-tamanmu-bertambah-indah  |  Masya Allah, hebat! Tamanmu bertambah indah
+ayo-baca-bersama-ayah-atau-bunda  |  Ayo baca bersama Ayah atau Bunda
+
+--- Tambahan ---
+cuci-tangan  |  Cuci tangan
+kumur-dan-hidung  |  Kumur dan hidung
+basuh-wajah  |  Basuh wajah
+tangan-sampai-siku  |  Tangan sampai siku
+kepala-dan-telinga  |  Kepala dan telinga
+basuh-kaki  |  Basuh kaki
+takbir  |  Takbir
+berdiri  |  Berdiri
+rukuk  |  Rukuk
+iktidal  |  Iktidal
+sujud  |  Sujud
+duduk  |  Duduk
+salam  |  Salam
+baju-bersih  |  Baju bersih
+sarung  |  Sarung
+sajadah  |  Sajadah
+mukena  |  Mukena
+bola-disimpan-dulu-ya  |  Bola disimpan dulu ya
+boneka-disimpan-dulu-ya  |  Boneka disimpan dulu ya
+permen-disimpan-dulu-ya  |  Permen disimpan dulu ya
